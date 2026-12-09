@@ -1,0 +1,4 @@
+# Dependencias de civerplay-verify.
+# El núcleo es stdlib (sin dependencias). Solo faster-whisper es opcional,
+# para --lang whisper (CPU local) y para el kernel GPU de kaggle/.
+faster-whisper>=1.0.0  # opcional: detección de idioma por audio (MIT)

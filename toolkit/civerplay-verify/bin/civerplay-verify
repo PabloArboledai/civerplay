@@ -1,0 +1,12 @@
+#!/bin/bash
+# civerplay-verify — lanzador único. Uso:
+#   civerplay-verify one --title "Titanic"
+#   civerplay-verify all --parallel 8
+#   civerplay-verify worker --interval 300
+#   civerplay-verify report
+# Requiere python3 (stdlib; faster-whisper solo para --lang whisper).
+# Las claves van por entorno: JELLYFIN_API_KEY, TMDB_API_KEY (nunca aquí).
+set -e
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+exec python3 "$HERE/civerplay_verify/cli.py" "$@"

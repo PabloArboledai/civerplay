@@ -1,0 +1,49 @@
+[auto] pasada 20261209-203440 | state=/tmp/civerplay-state
+[auto] modo OFFLINE: sin llave, solo semilla+cache
+[auto] movies desde JSON: 5737
+[auto] titulos unicos=4198 pendientes=4193
+[tmdb] semilla curacion: 2672 titulos con tmdb_id desde /home/hatch/workspace/civerplay-curacion-exitos-2026-12-09/tmdb-resultados-final.jsonl
+[auto] Jellyfin API: sin llave -> refrescos a cola (escaneo Jellyfin)
+[auto] progreso 100/4193 OK=4 MISMATCH=7 SIN_DATOS=89 ERROR=0 tmdb_llamadas=0 cache=6 semilla=25 1s
+[auto] progreso 200/4193 OK=15 MISMATCH=9 SIN_DATOS=176 ERROR=0 tmdb_llamadas=0 cache=18 semilla=57 2s
+[auto] progreso 300/4193 OK=30 MISMATCH=20 SIN_DATOS=250 ERROR=0 tmdb_llamadas=0 cache=39 semilla=94 2s
+[auto] progreso 400/4193 OK=65 MISMATCH=37 SIN_DATOS=298 ERROR=0 tmdb_llamadas=0 cache=80 semilla=158 3s
+[auto] progreso 500/4193 OK=91 MISMATCH=58 SIN_DATOS=351 ERROR=0 tmdb_llamadas=0 cache=113 semilla=210 3s
+[auto] progreso 600/4193 OK=109 MISMATCH=88 SIN_DATOS=403 ERROR=0 tmdb_llamadas=0 cache=140 semilla=269 3s
+[auto] progreso 700/4193 OK=133 MISMATCH=117 SIN_DATOS=450 ERROR=0 tmdb_llamadas=0 cache=171 semilla=328 4s
+[auto] progreso 800/4193 OK=153 MISMATCH=130 SIN_DATOS=517 ERROR=0 tmdb_llamadas=0 cache=239 semilla=363 4s
+[auto] progreso 900/4193 OK=177 MISMATCH=147 SIN_DATOS=576 ERROR=0 tmdb_llamadas=0 cache=269 semilla=414 5s
+[auto] progreso 1000/4193 OK=210 MISMATCH=158 SIN_DATOS=632 ERROR=0 tmdb_llamadas=0 cache=305 semilla=464 5s
+[auto] progreso 1100/4193 OK=228 MISMATCH=192 SIN_DATOS=680 ERROR=0 tmdb_llamadas=0 cache=344 semilla=524 5s
+[auto] progreso 1200/4193 OK=259 MISMATCH=227 SIN_DATOS=714 ERROR=0 tmdb_llamadas=0 cache=389 semilla=601 6s
+[auto] progreso 1300/4193 OK=290 MISMATCH=251 SIN_DATOS=759 ERROR=0 tmdb_llamadas=0 cache=429 semilla=666 6s
+[auto] progreso 1400/4193 OK=322 MISMATCH=277 SIN_DATOS=801 ERROR=0 tmdb_llamadas=0 cache=472 semilla=738 7s
+[auto] progreso 1500/4193 OK=347 MISMATCH=300 SIN_DATOS=853 ERROR=0 tmdb_llamadas=0 cache=503 semilla=792 7s
+[auto] progreso 1600/4193 OK=383 MISMATCH=315 SIN_DATOS=902 ERROR=0 tmdb_llamadas=0 cache=542 semilla=854 7s
+[auto] progreso 1700/4193 OK=416 MISMATCH=327 SIN_DATOS=957 ERROR=0 tmdb_llamadas=0 cache=581 semilla=901 8s
+[auto] progreso 1800/4193 OK=442 MISMATCH=343 SIN_DATOS=1015 ERROR=0 tmdb_llamadas=0 cache=615 semilla=947 8s
+[auto] progreso 1900/4193 OK=476 MISMATCH=367 SIN_DATOS=1057 ERROR=0 tmdb_llamadas=0 cache=658 semilla=1016 8s
+[auto] progreso 2000/4193 OK=520 MISMATCH=389 SIN_DATOS=1091 ERROR=0 tmdb_llamadas=0 cache=710 semilla=1090 9s
+[auto] progreso 2100/4193 OK=557 MISMATCH=420 SIN_DATOS=1123 ERROR=0 tmdb_llamadas=0 cache=755 semilla=1166 10s
+[auto] progreso 2200/4193 OK=602 MISMATCH=440 SIN_DATOS=1158 ERROR=0 tmdb_llamadas=0 cache=805 semilla=1235 10s
+[auto] progreso 2300/4193 OK=641 MISMATCH=465 SIN_DATOS=1194 ERROR=0 tmdb_llamadas=0 cache=850 semilla=1306 11s
+[auto] progreso 2400/4193 OK=669 MISMATCH=485 SIN_DATOS=1246 ERROR=0 tmdb_llamadas=0 cache=891 semilla=1365 11s
+[auto] progreso 2500/4193 OK=710 MISMATCH=503 SIN_DATOS=1287 ERROR=0 tmdb_llamadas=0 cache=942 semilla=1428 12s
+[auto] progreso 2600/4193 OK=725 MISMATCH=512 SIN_DATOS=1363 ERROR=0 tmdb_llamadas=0 cache=1082 semilla=1453 12s
+[auto] progreso 2700/4193 OK=731 MISMATCH=518 SIN_DATOS=1451 ERROR=0 tmdb_llamadas=0 cache=1258 semilla=1466 13s
+[auto] progreso 2800/4193 OK=762 MISMATCH=537 SIN_DATOS=1501 ERROR=0 tmdb_llamadas=0 cache=1299 semilla=1520 13s
+[auto] progreso 2900/4193 OK=782 MISMATCH=549 SIN_DATOS=1569 ERROR=0 tmdb_llamadas=0 cache=1333 semilla=1564 14s
+[auto] progreso 3000/4193 OK=803 MISMATCH=569 SIN_DATOS=1628 ERROR=0 tmdb_llamadas=0 cache=1390 semilla=1616 15s
+[auto] progreso 3100/4193 OK=829 MISMATCH=585 SIN_DATOS=1686 ERROR=0 tmdb_llamadas=0 cache=1425 semilla=1665 16s
+[auto] progreso 3200/4193 OK=853 MISMATCH=608 SIN_DATOS=1739 ERROR=0 tmdb_llamadas=0 cache=1483 semilla=1719 16s
+[auto] progreso 3300/4193 OK=882 MISMATCH=622 SIN_DATOS=1796 ERROR=0 tmdb_llamadas=0 cache=1522 semilla=1765 17s
+[auto] progreso 3400/4193 OK=900 MISMATCH=635 SIN_DATOS=1865 ERROR=0 tmdb_llamadas=0 cache=1543 semilla=1802 17s
+[auto] progreso 3500/4193 OK=924 MISMATCH=663 SIN_DATOS=1913 ERROR=0 tmdb_llamadas=0 cache=1580 semilla=1868 17s
+[auto] progreso 3600/4193 OK=969 MISMATCH=672 SIN_DATOS=1959 ERROR=0 tmdb_llamadas=0 cache=1630 semilla=1926 18s
+[auto] progreso 3700/4193 OK=995 MISMATCH=678 SIN_DATOS=2027 ERROR=0 tmdb_llamadas=0 cache=1747 semilla=1961 18s
+[auto] progreso 3800/4193 OK=1054 MISMATCH=692 SIN_DATOS=2054 ERROR=0 tmdb_llamadas=0 cache=1810 semilla=2039 19s
+[auto] progreso 3900/4193 OK=1077 MISMATCH=705 SIN_DATOS=2118 ERROR=0 tmdb_llamadas=0 cache=1826 semilla=2080 19s
+[auto] progreso 4000/4193 OK=1092 MISMATCH=709 SIN_DATOS=2199 ERROR=0 tmdb_llamadas=0 cache=1832 semilla=2103 20s
+[auto] progreso 4100/4193 OK=1113 MISMATCH=726 SIN_DATOS=2261 ERROR=0 tmdb_llamadas=0 cache=1864 semilla=2148 20s
+[auto] RESUMEN {"pasada": "20261209-203440", "generado": "2026-12-09 20:35:01", "titulos_unicos": 4198, "pendientes_al_inicio": 4193, "verificados": 4193, "OK": 1123, "MISMATCH": 734, "SIN_DATOS": 2336, "ERROR": 0, "refrescos_api": 0, "refrescos_en_cola": 1122, "llamadas_tmdb": 0, "cache_hits": 1874, "seed_hits": 2173, "segundos": 20.7}
+[auto] reportes en /tmp/civerplay-state/runs

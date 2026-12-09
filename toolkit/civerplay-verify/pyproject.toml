@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civerplay-verify"
+version = "0.1.0"
+description = "Verificación continua de CiverPlay: plataforma vs Drive, idioma de audio, metadatos en español"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+whisper = ["faster-whisper>=1.0.0"]
+
+[project.scripts]
+civerplay-verify = "civerplay_verify.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["civerplay_verify*"]

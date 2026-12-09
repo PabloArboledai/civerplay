@@ -1,0 +1,17 @@
+{
+  "pasada": "20261209-203440",
+  "generado": "2026-12-09 20:35:01",
+  "titulos_unicos": 4198,
+  "pendientes_al_inicio": 4193,
+  "verificados": 4193,
+  "OK": 1123,
+  "MISMATCH": 734,
+  "SIN_DATOS": 2336,
+  "ERROR": 0,
+  "refrescos_api": 0,
+  "refrescos_en_cola": 1122,
+  "llamadas_tmdb": 0,
+  "cache_hits": 1874,
+  "seed_hits": 2173,
+  "segundos": 20.7
+}
